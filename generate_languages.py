@@ -17,7 +17,7 @@ COLORS = {
     "TypeScript": "#06B6D4",
     "Java": "#EF4444",
     "C++": "#EC4899",
-    "C": "#8B5CF6",
+    "C": "#10B981",
     "Go": "#14B8A6",
     "Rust": "#F59E0B",
     "Shell": "#84CC16",
