@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390">
+<rect width="650" height="390" rx="16" fill="#0D1117"/>
+<text x="30" y="38" fill="#FFFFFF" font-size="22" font-weight="bold">My Coding Languages</text>
+<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.38 173.73 Z" fill="#8B5CF6" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 70.38 173.73 A 125 125 0 0 1 136.12 97.21 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 136.12 97.21 A 125 125 0 0 1 181.09 85.32 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 181.09 85.32 A 125 125 0 0 1 185.89 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 185.89 85.07 A 125 125 0 0 1 187.50 85.02 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 187.50 85.02 A 125 125 0 0 1 188.52 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 188.52 85.01 A 125 125 0 0 1 189.28 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 189.28 85.00 A 125 125 0 0 1 190.00 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
+<circle cx="370" cy="90" r="6" fill="#8B5CF6"/>
+<text x="385" y="95" fill="#FFFFFF" font-size="14">C</text>
+<text x="600" y="95" fill="#C9D1D9" font-size="14" text-anchor="end">79.7%</text>
+<circle cx="370" cy="120" r="6" fill="#A78BFA"/>
+<text x="385" y="125" fill="#FFFFFF" font-size="14">Jupyter Notebook</text>
+<text x="600" y="125" fill="#C9D1D9" font-size="14" text-anchor="end">13.2%</text>
+<circle cx="370" cy="150" r="6" fill="#F97316"/>
+<text x="385" y="155" fill="#FFFFFF" font-size="14">HTML</text>
+<text x="600" y="155" fill="#C9D1D9" font-size="14" text-anchor="end">6.0%</text>
+<circle cx="370" cy="180" r="6" fill="#94A3B8"/>
+<text x="385" y="185" fill="#FFFFFF" font-size="14">Makefile</text>
+<text x="600" y="185" fill="#C9D1D9" font-size="14" text-anchor="end">0.6%</text>
+<circle cx="370" cy="210" r="6" fill="#94A3B8"/>
+<text x="385" y="215" fill="#FFFFFF" font-size="14">Assembly</text>
+<text x="600" y="215" fill="#C9D1D9" font-size="14" text-anchor="end">0.2%</text>
+<circle cx="370" cy="240" r="6" fill="#3B82F6"/>
+<text x="385" y="245" fill="#FFFFFF" font-size="14">Python</text>
+<text x="600" y="245" fill="#C9D1D9" font-size="14" text-anchor="end">0.1%</text>
+<circle cx="370" cy="270" r="6" fill="#94A3B8"/>
+<text x="385" y="275" fill="#FFFFFF" font-size="14">Linker Script</text>
+<text x="600" y="275" fill="#C9D1D9" font-size="14" text-anchor="end">0.1%</text>
+<circle cx="370" cy="300" r="6" fill="#EC4899"/>
+<text x="385" y="305" fill="#FFFFFF" font-size="14">C++</text>
+<text x="600" y="305" fill="#C9D1D9" font-size="14" text-anchor="end">0.1%</text>
+</svg>
