@@ -4,7 +4,7 @@ I'm a developer building projects across the stack. Here is a live look at what 
 
 ### 🛠️ Most Used Languages
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NamyaVyas&theme=tokyonight)
+![My Language Stats](./languages.svg)
 
 ### 📫 Reach Me
 
