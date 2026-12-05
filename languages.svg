@@ -2,11 +2,11 @@
 <rect width="650" height="390" rx="16" fill="#0D1117"/>
 <text x="30" y="38" fill="#FFFFFF" font-size="22" font-weight="bold">My Coding Languages</text>
 <path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.38 173.73 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 70.38 173.73 A 125 125 0 0 1 136.12 97.21 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 136.12 97.21 A 125 125 0 0 1 181.09 85.32 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 70.38 173.73 A 125 125 0 0 1 136.11 97.21 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 136.11 97.21 A 125 125 0 0 1 181.09 85.32 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 181.09 85.32 A 125 125 0 0 1 185.89 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 185.89 85.07 A 125 125 0 0 1 187.50 85.02 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 187.50 85.02 A 125 125 0 0 1 188.52 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 185.89 85.07 A 125 125 0 0 1 187.50 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 187.50 85.03 A 125 125 0 0 1 188.52 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 188.52 85.01 A 125 125 0 0 1 189.28 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 189.28 85.00 A 125 125 0 0 1 190.00 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
 <circle cx="370" cy="90" r="6" fill="#10B981"/>
