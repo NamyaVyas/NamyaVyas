@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390">
 <rect width="650" height="390" rx="16" fill="#0D1117"/>
 <text x="30" y="38" fill="#FFFFFF" font-size="22" font-weight="bold">My Coding Languages</text>
-<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.31 173.97 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 70.31 173.97 A 125 125 0 0 1 135.85 97.34 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 135.85 97.34 A 125 125 0 0 1 180.93 85.33 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 180.93 85.33 A 125 125 0 0 1 185.72 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.30 173.97 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 70.30 173.97 A 125 125 0 0 1 135.85 97.34 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 135.85 97.34 A 125 125 0 0 1 180.92 85.33 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 180.92 85.33 A 125 125 0 0 1 185.72 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 185.72 85.07 A 125 125 0 0 1 187.33 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 187.33 85.03 A 125 125 0 0 1 188.35 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 188.35 85.01 A 125 125 0 0 1 189.11 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
