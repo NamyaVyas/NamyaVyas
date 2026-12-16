@@ -30,9 +30,11 @@ Explore my repositories for academic projects, AI/ML implementations, embedded s
 
 ### Connect
 
-- [LinkedIn](https://www.linkedin.com/in/namya-vyas/)
+[LinkedIn](https://www.linkedin.com/in/namya-vyas/)
 
-**Email:** namyavyas@gmail.com
+Email: [namyavyas@gmail.com](mailto:namyavyas@gmail.com)
+
+[Portfolio](https://namyavyas.github.io/)
 
 ### 🛠️ Most Used Languages
 
