@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390">
 <rect width="650" height="390" rx="16" fill="#0D1117"/>
 <text x="30" y="38" fill="#FFFFFF" font-size="22" font-weight="bold">My Coding Languages</text>
-<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.30 173.98 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 70.30 173.98 A 125 125 0 0 1 135.84 97.34 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 135.84 97.34 A 125 125 0 0 1 180.91 85.33 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 180.91 85.33 A 125 125 0 0 1 185.71 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 185.71 85.07 A 125 125 0 0 1 187.32 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 187.32 85.03 A 125 125 0 0 1 188.34 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 188.34 85.01 A 125 125 0 0 1 189.10 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 189.10 85.00 A 125 125 0 0 1 189.84 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.30 173.99 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 70.30 173.99 A 125 125 0 0 1 135.83 97.35 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 135.83 97.35 A 125 125 0 0 1 180.90 85.33 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 180.90 85.33 A 125 125 0 0 1 185.70 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 185.70 85.07 A 125 125 0 0 1 187.31 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 187.31 85.03 A 125 125 0 0 1 188.33 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 188.33 85.01 A 125 125 0 0 1 189.09 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 189.09 85.00 A 125 125 0 0 1 189.84 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 189.84 85.00 A 125 125 0 0 1 189.99 85.00 Z" fill="#22C55E" stroke="#0D1117" stroke-width="2"/>
 <path d="M 190 210 L 189.99 85.00 A 125 125 0 0 1 190.00 85.00 Z" fill="#FACC15" stroke="#0D1117" stroke-width="2"/>
 <circle cx="370" cy="90" r="6" fill="#10B981"/>
