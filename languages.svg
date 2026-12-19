@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390">
 <rect width="650" height="390" rx="16" fill="#0D1117"/>
 <text x="30" y="38" fill="#FFFFFF" font-size="22" font-weight="bold">My Coding Languages</text>
-<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.30 173.99 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 70.30 173.99 A 125 125 0 0 1 135.83 97.35 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 135.83 97.35 A 125 125 0 0 1 180.90 85.33 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 180.90 85.33 A 125 125 0 0 1 185.70 85.07 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 185.70 85.07 A 125 125 0 0 1 187.31 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 187.31 85.03 A 125 125 0 0 1 188.33 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 188.33 85.01 A 125 125 0 0 1 189.09 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 189.09 85.00 A 125 125 0 0 1 189.84 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 189.84 85.00 A 125 125 0 0 1 189.99 85.00 Z" fill="#22C55E" stroke="#0D1117" stroke-width="2"/>
-<path d="M 190 210 L 189.99 85.00 A 125 125 0 0 1 190.00 85.00 Z" fill="#FACC15" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 190.00 85.00 A 125 125 0 1 1 70.29 174.04 Z" fill="#10B981" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 70.29 174.04 A 125 125 0 0 1 135.78 97.37 Z" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 135.78 97.37 A 125 125 0 0 1 180.85 85.34 Z" fill="#F97316" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 180.85 85.34 A 125 125 0 0 1 185.65 85.08 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 185.65 85.08 A 125 125 0 0 1 187.26 85.03 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 187.26 85.03 A 125 125 0 0 1 188.28 85.01 Z" fill="#3B82F6" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 188.28 85.01 A 125 125 0 0 1 189.04 85.00 Z" fill="#94A3B8" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 189.04 85.00 A 125 125 0 0 1 189.79 85.00 Z" fill="#EC4899" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 189.79 85.00 A 125 125 0 0 1 189.96 85.00 Z" fill="#22C55E" stroke="#0D1117" stroke-width="2"/>
+<path d="M 190 210 L 189.96 85.00 A 125 125 0 0 1 190.00 85.00 Z" fill="#FACC15" stroke="#0D1117" stroke-width="2"/>
 <circle cx="370" cy="90" r="6" fill="#10B981"/>
 <text x="385" y="95" fill="#FFFFFF" font-size="14">C</text>
-<text x="600" y="95" fill="#C9D1D9" font-size="14" text-anchor="end">79.7%</text>
+<text x="600" y="95" fill="#C9D1D9" font-size="14" text-anchor="end">79.6%</text>
 <circle cx="370" cy="120" r="6" fill="#A78BFA"/>
 <text x="385" y="125" fill="#FFFFFF" font-size="14">Jupyter Notebook</text>
 <text x="600" y="125" fill="#C9D1D9" font-size="14" text-anchor="end">13.2%</text>
